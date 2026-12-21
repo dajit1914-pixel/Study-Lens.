@@ -1,0 +1,6 @@
+{
+  "name": "StudyLens",
+  "description": "Snap a photo of any study question or answer and watch every matching explainer video lined up in a row.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
