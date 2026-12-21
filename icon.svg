@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#1D4ED8"/>
+  <!-- Camera lens viewfinder brackets -->
+  <path d="M128 192V148C128 136.954 136.954 128 148 128H192" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M384 192V148C384 136.954 375.046 128 364 128H320" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128 320V364C128 375.046 136.954 384 148 384H192" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M384 320V364C384 375.046 375.046 384 364 384H320" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Play triangle representing video answers -->
+  <path d="M222 184L332 256L222 328V184Z" fill="#FFFFFF"/>
+</svg>
